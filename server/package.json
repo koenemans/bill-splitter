@@ -33,5 +33,9 @@
     "miniflare": "^5.20261208.1",
     "prettier": "^3.6.2",
     "wrangler": "^4.173.1"
+  },
+  "overrides": {
+    "glob": "^14.0.9",
+    "minimatch@>=7": "^11.0.12"
   }
 }
