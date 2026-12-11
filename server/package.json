@@ -30,8 +30,8 @@
     "eslint": "^9.38.0",
     "eslint-config-prettier": "^10.1.8",
     "jest": "^30.2.0",
-    "miniflare": "^5.20261006.1-alpha",
+    "miniflare": "^5.20261208.1",
     "prettier": "^3.6.2",
-    "wrangler": "^4.149.0"
+    "wrangler": "^4.173.1"
   }
 }
